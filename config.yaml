@@ -22,6 +22,9 @@ source:
   files: {2016: Nat2016us.zip, 2017: Nat2017US.zip, 2018: Nat2018us.zip, 2019: Nat2019us.zip,
           2020: Nat2020us.zip, 2021: nat2021us.zip, 2022: nat2022us.zip, 2023: Nat2023us.zip,
           2024: Nat2024us.zip}
+  # Byte sizes from the FTP directory listing (checked 2026-10-07); fetch verifies against these
+  sizes: {2016: 248367974, 2017: 242776873, 2018: 228246064, 2019: 226407903, 2020: 229997676,
+          2021: 232756903, 2022: 222103574, 2023: 229522736, 2024: 231829759}
 
 # Record layout, 1-based inclusive positions, from the User Guide to the 2024 Natality
 # Public Use File. VERIFY (V1): check every row against the guide for EACH year used;
