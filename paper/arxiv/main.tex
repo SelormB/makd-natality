@@ -155,6 +155,18 @@ This study has limitations. State missingness was simulated from WONDER marginal
 
 For low birthweight and preterm birth prediction from U.S.\ birth certificates, missingness-aware knowledge distillation performed comparably to imputation on simulated state missingness at real rates and better than imputation on records with naturally missing items. Evaluating models on naturally incomplete records, not only on simulated masks, changed the conclusion and should be standard practice when deployment-time missingness is at issue. Natural extensions are training on all available years, students for every jurisdiction, and validation in settings where state identifiers are available.
 
+\section*{Ethics statement}
+
+This study used only publicly available, de-identified data (the NCHS natality public-use files and CDC WONDER). The data contain no personal identifiers and the study involved no interaction with human subjects; under the U.S.\ Common Rule (45 CFR 46), analysis of such data does not constitute human subjects research, so institutional review board review and informed consent were not required.
+
+\section*{Funding}
+
+This research received no specific grant from any funding agency in the public, commercial or not-for-profit sectors.
+
+\section*{Competing interests}
+
+The author declares no competing interests.
+
 \section*{Use of AI tools}
 
 Claude (Anthropic) was used to write and test analysis code, process data, search the literature, generate figures, and draft parts of the text. The author designed the study, made the modeling decisions, reviewed the manuscript, and takes responsibility for its content.
